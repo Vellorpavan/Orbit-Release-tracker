@@ -1,6 +1,12 @@
-# Orbit Release Tracker
+<p align="center">
+  <img src="public/orbit.svg" alt="Orbit Release Tracker logo" width="84" height="84" />
+</p>
 
-A studio-grade release tracker for film and music teams. Manage upcoming premieres and past releases, track approval checklists, catch scheduling conflicts across platforms, and inspect releases with an interactive 3D vinyl record or film reel preview—all running locally in the browser with zero backend required.
+<h1 align="center">Orbit Release Tracker</h1>
+
+<p align="center">
+  A studio-grade release tracker for film and music teams. Manage upcoming premieres and past releases, track approval checklists, catch scheduling conflicts across platforms, and inspect releases with an interactive 3D vinyl record or film reel preview—all running locally in the browser with zero backend required.
+</p>
 
 ---
 
