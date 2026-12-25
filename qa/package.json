@@ -1,0 +1,8 @@
+{
+  "name": "orbit-render-check",
+  "private": true,
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "node-gles-webgl2": "^0.5.2"
+  }
+}
